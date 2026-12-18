@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import deliverySlotsRouter from "./routes/deliverySlots.routes.js";
+import couponsRouter from "./routes/coupons.routes.js";
 
 const app = express();
 
@@ -18,6 +19,7 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/delivery-slots", deliverySlotsRouter);
+app.use("/api/coupons", couponsRouter);
 
 app.listen(PORT, () => {
   console.log(`API running at http://localhost:${PORT}`);
