@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import deliverySlotsRouter from "./routes/deliverySlots.routes.js";
 
 const app = express();
 
@@ -15,6 +16,8 @@ app.get("/api/health", (req, res) => {
     timestamp: new Date().toISOString(),
   });
 });
+
+app.use("/api/delivery-slots", deliverySlotsRouter);
 
 app.listen(PORT, () => {
   console.log(`API running at http://localhost:${PORT}`);
