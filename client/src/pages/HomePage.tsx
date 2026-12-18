@@ -92,7 +92,9 @@ export default function HomePage() {
             <p className="text-sm font-semibold text-red-800">
               Could not load products
             </p>
-            <p className="mt-1 text-sm text-red-700">{error.message}</p>
+            <p className="mt-1 text-sm text-red-700">
+              {error?.message ?? "Unknown error"}
+            </p>
 
             <button
               type="button"

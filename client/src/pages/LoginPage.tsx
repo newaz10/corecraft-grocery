@@ -50,7 +50,9 @@ export default function LoginPage() {
 
   const errorMessage =
     validationError ||
-    (loginMutation.isError ? loginMutation.error.message : "");
+    (loginMutation.isError
+      ? (loginMutation.error?.message ?? "Login failed")
+      : "");
 
   return (
     <div className="min-h-screen bg-gray-50">

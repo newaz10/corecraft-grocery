@@ -70,7 +70,7 @@ export default function OrdersPage() {
                 Could not load your orders
               </p>
               <p className="mt-1 text-sm text-red-700">
-                {ordersQuery.error.message}
+                {ordersQuery.error?.message ?? "Unknown error"}
               </p>
 
               <button
