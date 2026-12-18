@@ -340,8 +340,8 @@ export default function CheckoutPage() {
                     {item.title}
                   </p>
                   <p className="mt-0.5 text-xs text-gray-500">
-                    {formatBDT(item.bdtPrice)} / {item.unit} · qty{" "}
-                    {item.quantity}
+                    {formatBDT(item.bdtPrice)}
+                    {item.unit ? ` / ${item.unit}` : ""} · qty {item.quantity}
                   </p>
                 </div>
 

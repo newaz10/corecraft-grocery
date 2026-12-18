@@ -38,7 +38,10 @@ export default function ProductCard({ product }: ProductCardProps) {
         <h3 className="line-clamp-2 text-sm font-medium text-gray-900">
           {product.title}
         </h3>
-        <p className="mt-1 text-xs text-gray-500">{product.unit}</p>
+
+        {product.unit && (
+          <p className="mt-1 text-xs text-gray-500">{product.unit}</p>
+        )}
 
         <div className="mt-auto flex items-center justify-between pt-3">
           <p className="text-base font-bold text-gray-900">

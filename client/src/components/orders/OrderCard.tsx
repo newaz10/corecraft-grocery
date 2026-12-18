@@ -105,7 +105,8 @@ export default function OrderCard({ order }: OrderCardProps) {
                     {item.title}
                   </p>
                   <p className="mt-0.5 text-xs text-gray-500">
-                    {formatBDT(item.price)} / {item.unit} · qty {item.quantity}
+                    {formatBDT(item.price)}
+                    {item.unit ? ` / ${item.unit}` : ""} · qty {item.quantity}
                   </p>
                 </div>
 

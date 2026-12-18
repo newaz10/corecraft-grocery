@@ -30,7 +30,7 @@ function sanitizeItems(items) {
     const title = String(item.title || "").trim();
     const price = Math.round(Number(item.price));
     const quantity = Number(item.quantity);
-    const unit = String(item.unit || "pc").trim();
+    const unit = String(item.unit || "").trim();
     const thumbnail = String(item.thumbnail || "").trim();
 
     if (!Number.isFinite(id)) {

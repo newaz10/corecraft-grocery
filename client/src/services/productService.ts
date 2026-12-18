@@ -55,7 +55,7 @@ function mapDummyProductToProduct(product: DummyJsonProduct): Product {
     bdtPrice: Math.round((product.price ?? 0) * APP_CONFIG.usdToBdt),
     thumbnail: product.thumbnail ?? "",
     stock: product.stock ?? 0,
-    unit: product.unit ?? "pc",
+    unit: product.unit ?? "",
     category: product.category ?? "groceries",
     tags: product.tags ?? [],
   };

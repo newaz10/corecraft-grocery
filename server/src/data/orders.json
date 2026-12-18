@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "ORD-956C7BE6",
+    "userId": 1,
+    "customer": {
+      "name": "MH Newaz",
+      "phone": "+8801829000670",
+      "address": "99/C, Mirpur, Dhaka"
+    },
+    "items": [
+      {
+        "id": 17,
+        "title": "Beef Steak",
+        "price": 1559,
+        "quantity": 2,
+        "unit": "",
+        "thumbnail": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp"
+      }
+    ],
+    "subtotal": 3118,
+    "discount": 150,
+    "deliveryFee": 0,
+    "total": 2968,
+    "couponCode": "BIG150",
+    "deliverySlot": {
+      "id": "2026-12-19_10",
+      "label": "2026-12-19 10:00 AM - 11:00 AM"
+    },
+    "paymentMethod": "cash_on_delivery",
+    "status": "pending",
+    "createdAt": "2026-12-18T12:16:38.631Z"
+  }
+]
