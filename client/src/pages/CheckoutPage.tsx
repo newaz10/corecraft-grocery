@@ -195,7 +195,7 @@ export default function CheckoutPage() {
       <div className="min-h-screen bg-gray-50">
         <Header />
 
-        <main className="mx-auto max-w-md px-4 py-8">
+        <main className="mx-auto max-w-md md:max-w-2xl px-4 py-8">
           <div className="rounded-2xl border border-green-200 bg-white p-5 shadow-sm">
             <span className="flex h-12 w-12 items-center justify-center rounded-full bg-green-600 text-white">
               <svg
@@ -280,7 +280,7 @@ export default function CheckoutPage() {
       <div className="min-h-screen bg-gray-50">
         <Header />
 
-        <main className="mx-auto max-w-md px-4 py-12">
+        <main className="mx-auto max-w-md md:max-w-2xl px-4 py-12">
           <div className="rounded-2xl border border-dashed border-gray-300 bg-white p-6 text-center">
             <h1 className="text-base font-bold text-gray-900">
               Your cart is empty
@@ -308,7 +308,7 @@ export default function CheckoutPage() {
     <div className="min-h-screen bg-gray-50 pb-32">
       <Header />
 
-      <main className="mx-auto max-w-md space-y-3 px-4 py-4">
+      <main className="mx-auto max-w-md md:max-w-2xl space-y-3 px-4 py-4">
         <div className="flex items-center justify-between gap-2">
           <h1 className="text-lg font-bold text-gray-900">Checkout</h1>
           <Link
@@ -502,7 +502,7 @@ export default function CheckoutPage() {
       </main>
 
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto max-w-md px-4 pb-4 pt-3">
+        <div className="mx-auto max-w-md md:max-w-2xl px-4 pb-4 pt-3">
           <div className="flex items-center justify-between gap-3">
             <div className="min-w-0">
               <p className="truncate text-[11px] text-gray-500">

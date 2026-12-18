@@ -37,7 +37,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-gray-50 pb-28">
       <Header />
 
-      <main className="mx-auto max-w-md px-4">
+      <main className="mx-auto max-w-md px-4 md:max-w-4xl lg:max-w-6xl">
         <section className="mt-4 rounded-xl bg-green-700 p-4 text-white">
           <p className="text-sm font-semibold">
             Fresh groceries, delivered fast
@@ -52,7 +52,7 @@ export default function HomePage() {
             Search groceries
           </label>
 
-          <div className="relative">
+          <div className="relative md:max-w-xl">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -80,8 +80,8 @@ export default function HomePage() {
         </div>
 
         {isLoading && (
-          <div className="mt-4 grid grid-cols-2 gap-3">
-            {Array.from({ length: 6 }).map((_, index) => (
+          <div className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            {Array.from({ length: 10 }).map((_, index) => (
               <ProductSkeleton key={index} />
             ))}
           </div>
@@ -134,7 +134,7 @@ export default function HomePage() {
               {filteredProducts.length === 1 ? "product" : "products"} found
             </p>
 
-            <div className="mt-3 grid grid-cols-2 gap-3">
+            <div className="mt-3 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
               {filteredProducts.map((product) => (
                 <ProductCard key={product.id} product={product} />
               ))}

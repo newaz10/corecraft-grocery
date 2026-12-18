@@ -18,7 +18,7 @@ export default function OrdersPage() {
     <div className="min-h-screen bg-gray-50 pb-10">
       <Header />
 
-      <main className="mx-auto max-w-md px-4 py-4">
+      <main className="mx-auto max-w-md px-4 py-4 md:max-w-4xl lg:max-w-6xl">
         <div className="flex items-end justify-between gap-3">
           <div>
             <h1 className="text-lg font-bold text-gray-900">My Orders</h1>
@@ -40,7 +40,7 @@ export default function OrdersPage() {
         {!ordersQuery.isLoading &&
           !ordersQuery.isError &&
           orders.length > 0 && (
-            <div className="mt-4 grid grid-cols-2 gap-2">
+            <div className="mt-4 grid grid-cols-2 gap-2 md:max-w-sm">
               <div className="rounded-xl border border-gray-200 bg-white p-3">
                 <p className="text-[11px] font-semibold uppercase tracking-wide text-gray-500">
                   Orders
@@ -106,7 +106,7 @@ export default function OrdersPage() {
           {!ordersQuery.isLoading &&
             !ordersQuery.isError &&
             orders.length > 0 && (
-              <div className="space-y-3">
+              <div className="grid gap-3 md:grid-cols-2">
                 {orders.map((order) => (
                   <OrderCard key={order.id} order={order} />
                 ))}

@@ -83,7 +83,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   />
                 </svg>
               </button>
-              <span className="min-w-[1.25rem] text-center text-sm font-bold text-green-700">
+              <span className="min-w-5 text-center text-sm font-bold text-green-700">
                 {quantity}
               </span>
               <button

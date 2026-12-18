@@ -20,7 +20,7 @@ export default function CartBottomBar() {
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 backdrop-blur">
-      <div className="mx-auto max-w-md px-4 pb-4 pt-3">
+      <div className="mx-auto max-w-md md:max-w-4xl lg:max-w-6xl px-4 pb-4 pt-3">
         {!isMinOrderMet ? (
           <p className="text-xs font-medium text-amber-700">
             Add {formatBDT(missingMinOrder)} more to meet the minimum order.
